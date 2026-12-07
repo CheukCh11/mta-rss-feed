@@ -1,6 +1,6 @@
-HEARTBEAT_MSG_ID:1579270073871372432
-lmm:alert:279416:26
-lmm:planned_work:36946
+lmm:alert:279479:26
+lmm:alert:279478:26
+lmm:alert:279480:26
 lmm:planned_work:36912
 lmm:planned_work:36911
 lmm:planned_work:36910
@@ -27,7 +27,6 @@ lmm:planned_work:36846
 lmm:planned_work:36840
 lmm:planned_work:36839
 lmm:planned_work:36836
-lmm:planned_work:36803
 lmm:planned_work:36744
 lmm:planned_work:36743
 lmm:planned_work:36742
@@ -150,7 +149,6 @@ lmm:planned_work:36270
 lmm:planned_work:36269
 lmm:planned_work:36268
 lmm:planned_work:36267
-lmm:planned_work:36261
 lmm:planned_work:36214
 lmm:planned_work:36211
 lmm:planned_work:36210
@@ -159,7 +157,6 @@ lmm:planned_work:36207
 lmm:planned_work:36185
 lmm:planned_work:36184
 lmm:planned_work:36174
-lmm:planned_work:36008
 lmm:planned_work:35982
 lmm:planned_work:35981
 lmm:planned_work:35772

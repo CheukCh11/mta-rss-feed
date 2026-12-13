@@ -1,7 +1,5 @@
-lmm:alert:280306:26
-lmm:alert:280308:26
-lmm:alert:280309:26
-lmm:planned_work:37103
+lmm:alert:280360:26
+lmm:alert:280359:26
 lmm:planned_work:37099
 lmm:planned_work:37054
 lmm:planned_work:37053
@@ -151,7 +149,6 @@ lmm:planned_work:36412
 lmm:planned_work:36411
 lmm:planned_work:36410
 lmm:planned_work:36408
-lmm:planned_work:36402
 lmm:planned_work:36401
 lmm:planned_work:36397
 lmm:planned_work:36396
@@ -166,8 +163,6 @@ lmm:planned_work:36270
 lmm:planned_work:36269
 lmm:planned_work:36214
 lmm:planned_work:36184
-lmm:planned_work:35982
-lmm:planned_work:35981
 lmm:planned_work:35772
 lmm:planned_work:35124
 lmm:planned_work:35011
